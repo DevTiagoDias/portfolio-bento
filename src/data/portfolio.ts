@@ -5,9 +5,9 @@ export const portfolioData: ProfileData = {
   role: "Ciência da Computação | Automação, Dados & Agentes de IA",
   bio: "Desenvolvo automações em Python, sistemas web em TypeScript e soluções orientadas a dados. Atualmente focado em Engenharia de Agentes de IA, integração de LLMs e arquiteturas com RAG.",
   location: "Porto Alegre, RS",
-  email: "seuemail@exemplo.com",
+  email: "tiago68dias@gmail.com",
   githubUsername: "DevTiagoDias",
-  linkedinUrl: "https://linkedin.com/in/seu-usuario",
+  linkedinUrl: "https://linkedin.com/in/tiago-dias-3767b6326",
   currentFocus:
     "Python aplicado à IA e integração com APIs de LLMs (OpenAI e Gemini)",
   stack: [
