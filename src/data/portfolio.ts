@@ -7,7 +7,7 @@ export const portfolioData: ProfileData = {
   location: "Porto Alegre, RS",
   email: "tiago68dias@gmail.com",
   githubUsername: "DevTiagoDias",
-  linkedinUrl: "https://linkedin.com/in/tiago-dias-3767b6326",
+  linkedinUrl: "https://www.linkedin.com/in/tiago-costa-3767b6326?utm_source=share_via&utm_content=profile&utm_medium=member_android",
   currentFocus:
     "Python aplicado à IA e integração com APIs de LLMs (OpenAI e Gemini)",
   stack: [
