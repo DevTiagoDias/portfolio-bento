@@ -2,7 +2,7 @@
 
 Portfólio pessoal desenvolvido em formato **Bento Grid** com Next.js, TypeScript e Tailwind CSS. O projeto centraliza meus trabalhos em automação, análise de dados, desenvolvimento web e a trilha de estudos em Engenharia de Agentes de IA, com foco em arquitetura modular, tema escuro e performance.
 
-> **Demo ao vivo:** [portfolio-bento.vercel.app](https://seu-link-na-vercel.vercel.app)
+> **Demo ao vivo:** [portifoliotiagodias.vercel.app](https://portifoliotiagodias.vercel.app/)
 
 ## Funcionalidades
 
