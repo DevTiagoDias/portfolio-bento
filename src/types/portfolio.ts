@@ -21,4 +21,16 @@ export interface ProfileData {
     items: string[];
   }[];
   projects: Project[];
+  timeline: TimelineItem[];
 }
+
+export interface TimelineItem {
+  title: string;
+  organization: string;
+  period: string;
+  description: string;
+  type: "work" | "education";
+}
+
+// Dentro de ProfileData, adicione:
+// timeline: TimelineItem[];

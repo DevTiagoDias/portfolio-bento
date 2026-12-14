@@ -13,7 +13,6 @@ interface GithubRepo {
 
 export async function GithubCard({ username }: { username: string }) {
   let repos: GithubRepo[] = [];
-
   try {
     const res = await fetch(
       `https://api.github.com/users/${username}/repos?sort=updated&per_page=3`,

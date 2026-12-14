@@ -1,13 +1,13 @@
 import { ProfileData } from "@/types/portfolio";
 
 export const portfolioData: ProfileData = {
-  name: "Seu Nome",
+  name: "Tiago Dias",
   role: "Desenvolvedor de Software",
   bio: "Construindo aplicações web, automações e sistemas focados em performance e arquitetura limpa.",
   location: "Porto Alegre, RS",
-  email: "seuemail@exemplo.com",
-  githubUsername: "seu-usuario",
-  linkedinUrl: "https://linkedin.com/in/seu-usuario",
+  email: "tiago68dias@gmail.com",
+  githubUsername: "DevTiagoDias",
+  linkedinUrl: "https://linkedin.com/in/DevTiagoDias",
   currentFocus: "Arquitetura modular com Next.js e TypeScript",
   stack: [
     { category: "Linguagens", items: ["TypeScript", "Python", "C", "SQL"] },
@@ -27,7 +27,23 @@ export const portfolioData: ProfileData = {
       title: "Pipeline de Automação",
       description: "Script de processamento de dados e geração automatizada de relatórios.",
       tags: ["Python", "Pandas", "SQL"],
-      repoUrl: "https://github.com/seu-usuario/projeto-2",
+      repoUrl: "https://github.com/DevTiagoDias/SAP-QA32-Automation",
+    },
+  ],
+  timeline: [
+    {
+      title: "Análise de Dados & Automação",
+      organization: "Empresa / Experiência",
+      period: "2025 - 2026",
+      description: "Automação de relatórios com Python, Pandas, Power Query e dashboards em Power BI.",
+      type: "work",
+    },
+    {
+      title: "Bacharelado em Ciência da Computação",
+      organization: "UFRGS",
+      period: "2026 - Atual",
+      description: "Algoritmos, programação em C, circuitos digitais, lógica e engenharia de software.",
+      type: "education",
     },
   ],
 };
