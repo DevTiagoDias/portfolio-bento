@@ -1,4 +1,5 @@
-import { Github, Star, GitFork } from "lucide-react";
+import { Star, GitFork } from "lucide-react";
+import { GithubIcon } from "@/components/icons/BrandIcons";
 import { BentoCard } from "./BentoCard";
 
 interface GithubRepo {
@@ -29,7 +30,7 @@ export async function GithubCard({ username }: { username: string }) {
     <BentoCard className="md:col-span-2">
       <div className="mb-4 flex items-center justify-between">
         <div className="flex items-center gap-2 text-sm font-medium text-neutral-300">
-          <Github className="h-4 w-4 text-white" />
+          <GithubIcon className="h-4 w-4 text-white" />
           <span>Atividade recente no GitHub</span>
         </div>
         <a
