@@ -2,9 +2,26 @@ export interface Project {
   title: string;
   description: string;
   tags: string[];
-  repoUrl: string;
+  repoUrl?: string;
   liveUrl?: string;
+  image?: string;
   featured?: boolean;
+}
+
+export interface TimelineItem {
+  title: string;
+  organization: string;
+  period: string;
+  description: string;
+  type: "work" | "education";
+}
+
+export interface RoadmapStep {
+  level: string;
+  title: string;
+  topics: string[];
+  progress: number;
+  status: "completed" | "in_progress" | "upcoming";
 }
 
 export interface ProfileData {
@@ -21,16 +38,6 @@ export interface ProfileData {
     items: string[];
   }[];
   projects: Project[];
+  roadmap: RoadmapStep[];
   timeline: TimelineItem[];
 }
-
-export interface TimelineItem {
-  title: string;
-  organization: string;
-  period: string;
-  description: string;
-  type: "work" | "education";
-}
-
-// Dentro de ProfileData, adicione:
-// timeline: TimelineItem[];

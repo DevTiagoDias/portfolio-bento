@@ -4,8 +4,9 @@ import { BentoCard } from "@/components/bento/BentoCard";
 import { ProfileCard } from "@/components/bento/ProfileCard";
 import { GithubCard } from "@/components/bento/GithubCard";
 import { ProjectCard } from "@/components/bento/ProjectCard";
-import { StackCard } from "@/components/bento/StackCard";
+import { RoadmapCard } from "@/components/bento/RoadmapCard";
 import { TimelineCard } from "@/components/bento/TimelineCard";
+import { StackCard } from "@/components/bento/StackCard";
 
 export default function HomePage() {
   return (
@@ -18,7 +19,7 @@ export default function HomePage() {
         <BentoCard className="flex flex-col justify-between">
           <div className="flex items-center gap-2 text-xs font-medium text-neutral-400">
             <span className="h-2 w-2 animate-pulse rounded-full bg-emerald-400" />
-            <span>Construindo agora</span>
+            <span>Foco atual</span>
           </div>
           <p className="mt-4 text-sm font-medium text-neutral-200">
             {portfolioData.currentFocus}
@@ -35,9 +36,15 @@ export default function HomePage() {
           </div>
         </BentoCard>
 
-        {portfolioData.projects.map((project) => (
-          <ProjectCard key={project.title} project={project} />
+        {portfolioData.projects.map((project, index) => (
+          <ProjectCard
+          key={project.title}
+          project={project}
+          fullWidth={index === 0 && portfolioData.projects.length % 2 !== 0}
+        />
         ))}
+
+        <RoadmapCard steps={portfolioData.roadmap} />
 
         <TimelineCard items={portfolioData.timeline} />
 
